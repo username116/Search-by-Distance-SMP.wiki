@@ -1257,7 +1257,7 @@ try:
             sortie_streaming_key = " "
             note = " "
 
-            sortie_streaming_key = subprocess.check_output(["E:/Programmes/Musique/Essentia/Extracteurs/essentia_streaming_key.exe", fichier, "."], universal_newlines=True)
+            sortie_streaming_key = subprocess.check_output(["E:/Programmes/Essentia/Extracteurs/essentia_streaming_key.exe", fichier, "."], universal_newlines=True)
 
             note = re.search(r"key:\s+(\w.+)$", sortie_streaming_key).group(1)
             note = note.replace("major", "")          #  note.group()   note.strip()
