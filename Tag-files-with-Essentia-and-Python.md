@@ -105,7 +105,7 @@ key                   Am
 
 <details><summary>Tags saved in file</summary>
 
-(This isn't the exact name of the tags, it's the way I display my Properties panel thanks to the advanced setting : Display > Properties dialog > Standard fields )
+This isn't the exact name of the tags, it's the way they are displayed in foobar2000's Properties window, thanks to the advanced setting : Display > Properties dialog > Standard fields .
 
 ```
 Artist name           : Tommy Guerrero
@@ -187,6 +187,9 @@ The song Slow Roll can be listened to on [Bandcamp](https://tommy-guerrero-too-g
 | [Timbre](https://essentia.upf.edu/models.html#timbre)                             | timbre-discogs-effnet             |
 | [Tonal/atonal](https://essentia.upf.edu/models.html#tonal-atonal)                 | tonal_atonal-discogs-effnet       |
 
+About [Genre Rosamerica](https://acousticbrainz.org/datasets/accuracy#genre_rosamerica).  
+About [Genre Tzanetakis](https://acousticbrainz.org/datasets/accuracy#genre_tzanetakis).  
+About [FMA Small](https://github.com/mdeff/fma).
 
 
 # Python scripts
