@@ -237,61 +237,61 @@ option_affichage_barres_d_avencement = True
 option_affichage_des_classes = False
 
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/genre_rosamerica-discogs-effnet-1.json', 'r') as json_file_rosa:
+with open('E:/Programmes/Essentia/Models/genre_rosamerica-discogs-effnet-1.json', 'r') as json_file_rosa:
     metadata_rosa = json.load(json_file_rosa)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/genre_tzanetakis-discogs-effnet-1.json', 'r') as json_file_tzan:
+with open('E:/Programmes/Essentia/Models/genre_tzanetakis-discogs-effnet-1.json', 'r') as json_file_tzan:
     metadata_tzan = json.load(json_file_tzan)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/fma_small-discogs-effnet-1.json', 'r') as json_file_fma:
+with open('E:/Programmes/Essentia/Models/fma_small-discogs-effnet-1.json', 'r') as json_file_fma:
     metadata_fma = json.load(json_file_fma)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/genre_discogs400-discogs-effnet-1.json', 'r') as json_file_discogs:
+with open('E:/Programmes/Essentia/Models/genre_discogs400-discogs-effnet-1.json', 'r') as json_file_discogs:
     metadata_discogs = json.load(json_file_discogs)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/approachability_2c-discogs-effnet-1.json', 'r') as json_file_appro:
+with open('E:/Programmes/Essentia/Models/approachability_2c-discogs-effnet-1.json', 'r') as json_file_appro:
     metadata_appro = json.load(json_file_appro)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/engagement_2c-discogs-effnet-1.json', 'r') as json_file_enga:
+with open('E:/Programmes/Essentia/Models/engagement_2c-discogs-effnet-1.json', 'r') as json_file_enga:
     metadata_enga = json.load(json_file_enga)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/deam-msd-musicnn-2.json', 'r') as json_file_ar_val:
+with open('E:/Programmes/Essentia/Models/deam-msd-musicnn-2.json', 'r') as json_file_ar_val:
     metadata_ar_val = json.load(json_file_ar_val)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/danceability-discogs-effnet-1.json', 'r') as json_file_danc:
+with open('E:/Programmes/Essentia/Models/danceability-discogs-effnet-1.json', 'r') as json_file_danc:
     metadata_danc = json.load(json_file_danc)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_aggressive-discogs-effnet-1.json', 'r') as json_file_aggr:
+with open('E:/Programmes/Essentia/Models/mood_aggressive-discogs-effnet-1.json', 'r') as json_file_aggr:
     metadata_aggr = json.load(json_file_aggr)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_happy-discogs-effnet-1.json', 'r') as json_file_happy:
+with open('E:/Programmes/Essentia/Models/mood_happy-discogs-effnet-1.json', 'r') as json_file_happy:
     metadata_happy = json.load(json_file_happy)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_party-discogs-effnet-1.json', 'r') as json_file_party:
+with open('E:/Programmes/Essentia/Models/mood_party-discogs-effnet-1.json', 'r') as json_file_party:
     metadata_party = json.load(json_file_party)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_relaxed-discogs-effnet-1.json', 'r') as json_file_relax:
+with open('E:/Programmes/Essentia/Models/mood_relaxed-discogs-effnet-1.json', 'r') as json_file_relax:
     metadata_relax = json.load(json_file_relax)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_sad-discogs-effnet-1.json', 'r') as json_file_sad:
+with open('E:/Programmes/Essentia/Models/mood_sad-discogs-effnet-1.json', 'r') as json_file_sad:
     metadata_sad = json.load(json_file_sad)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_acoustic-discogs-effnet-1.json', 'r') as json_file_acou:
+with open('E:/Programmes/Essentia/Models/mood_acoustic-discogs-effnet-1.json', 'r') as json_file_acou:
     metadata_acou = json.load(json_file_acou)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_electronic-discogs-effnet-1.json', 'r') as json_file_elec:
+with open('E:/Programmes/Essentia/Models/mood_electronic-discogs-effnet-1.json', 'r') as json_file_elec:
     metadata_elec = json.load(json_file_elec)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/voice_instrumental-discogs-effnet-1.json', 'r') as json_file_vo_inst:
+with open('E:/Programmes/Essentia/Models/voice_instrumental-discogs-effnet-1.json', 'r') as json_file_vo_inst:
     metadata_vo_inst = json.load(json_file_vo_inst)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/gender-discogs-effnet-1.json', 'r') as json_file_vo_gend:
+with open('E:/Programmes/Essentia/Models/gender-discogs-effnet-1.json', 'r') as json_file_vo_gend:
     metadata_vo_gend = json.load(json_file_vo_gend)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/timbre-discogs-effnet-1.json', 'r') as json_file_timbre:
+with open('E:/Programmes/Essentia/Models/timbre-discogs-effnet-1.json', 'r') as json_file_timbre:
     metadata_timbre = json.load(json_file_timbre)
 
-with open('E:/Programmes/Musique/Essentia/Essentia Python/Models/tonal_atonal-discogs-effnet-1.json', 'r') as json_file_to_aton:
+with open('E:/Programmes/Essentia/Models/tonal_atonal-discogs-effnet-1.json', 'r') as json_file_to_aton:
     metadata_to_aton = json.load(json_file_to_aton)
 
 
@@ -409,10 +409,10 @@ try:
 
             résultat_rosa = []
 
-            embedding_model_rosa = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_rosa = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_rosa = embedding_model_rosa(audio)
 
-            model_rosa = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/genre_rosamerica-discogs-effnet-1.pb", output="model/Softmax")
+            model_rosa = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/genre_rosamerica-discogs-effnet-1.pb", output="model/Softmax")
             predictions_rosa = model_rosa(embeddings_rosa)
 
             for label, probability in zip(metadata_rosa['classes'], predictions_rosa.mean(axis=0)):
@@ -454,10 +454,10 @@ try:
 
             résultat_tzan = []
 
-            embedding_model_tzan = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_tzan = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_tzan = embedding_model_tzan(audio)
 
-            model_tzan = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/genre_tzanetakis-discogs-effnet-1.pb", output="model/Softmax")
+            model_tzan = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/genre_tzanetakis-discogs-effnet-1.pb", output="model/Softmax")
             predictions_tzan = model_tzan(embeddings_tzan)
 
             for label, probability in zip(metadata_tzan['classes'], predictions_tzan.mean(axis=0)):
@@ -501,10 +501,10 @@ try:
 
             résultat_fma = []
 
-            embedding_model_fma = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_fma = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_fma = embedding_model_fma(audio)
 
-            model_fma = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/fma_small-discogs-effnet-1.pb")
+            model_fma = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/fma_small-discogs-effnet-1.pb")
             predictions_fma = model_fma(embeddings_fma)
 
             for label, probability in zip(metadata_fma['classes'], predictions_fma.mean(axis=0)):
@@ -542,10 +542,10 @@ try:
             résultat_ordre_décr_discogs = []
             group_01_discogs, group_02_discogs, group_03_discogs, group_04_discogs, group_05_discogs, group_06_discogs, group_07_discogs, group_08_discogs, group_09_discogs, group_10_discogs, group_11_discogs, group_12_discogs, group_13_discogs, group_14_discogs, group_15_discogs, group_16_discogs, group_17_discogs, group_18_discogs = ([] for i in range(18))
 
-            embedding_model_discogs = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_discogs = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_discogs = embedding_model_discogs(audio)
 
-            model_discogs = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/genre_discogs400-discogs-effnet-1.pb", input="serving_default_model_Placeholder", output="PartitionedCall:0")
+            model_discogs = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/genre_discogs400-discogs-effnet-1.pb", input="serving_default_model_Placeholder", output="PartitionedCall:0")
             predictions_discogs = model_discogs(embeddings_discogs)
 
             résultat_ordre_discogs = list(zip(metadata_discogs['classes'], predictions_discogs.mean(axis=0)))
@@ -665,10 +665,10 @@ try:
 
             résultat_appro = []
 
-            embedding_model_appro = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_appro = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_appro = embedding_model_appro(audio)
 
-            model_appro = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/approachability_2c-discogs-effnet-1.pb", output="model/Softmax")
+            model_appro = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/approachability_2c-discogs-effnet-1.pb", output="model/Softmax")
             predictions_appro = model_appro(embeddings_appro)
 
             for label, probability in zip(metadata_appro['classes'], predictions_appro.mean(axis=0)):
@@ -703,10 +703,10 @@ try:
 
             résultat_enga = []
 
-            embedding_model_enga = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_enga = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_enga = embedding_model_enga(audio)
 
-            model_enga = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/engagement_2c-discogs-effnet-1.pb", output="model/Softmax")
+            model_enga = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/engagement_2c-discogs-effnet-1.pb", output="model/Softmax")
             predictions_enga = model_enga(embeddings_enga)
 
             for label, probability in zip(metadata_enga['classes'], predictions_enga.mean(axis=0)):
@@ -741,10 +741,10 @@ try:
 
             résultat_ar_val = []
 
-            embedding_model_ar_val = TensorflowPredictMusiCNN(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/msd-musicnn-1.pb", output="model/dense/BiasAdd")
+            embedding_model_ar_val = TensorflowPredictMusiCNN(graphFilename="E:/Programmes/Essentia/Models/msd-musicnn-1.pb", output="model/dense/BiasAdd")
             embeddings_ar_val = embedding_model_ar_val(audio)
 
-            model_ar_val = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/deam-msd-musicnn-2.pb", output="model/Identity")
+            model_ar_val = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/deam-msd-musicnn-2.pb", output="model/Identity")
             predictions_ar_val = model_ar_val(embeddings_ar_val)
 
             for label, probability in zip(metadata_ar_val['classes'], predictions_ar_val.mean(axis=0)):
@@ -778,10 +778,10 @@ try:
 
             résultat_danc = []
 
-            embedding_model_danc = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_danc = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_danc = embedding_model_danc(audio)
 
-            model_danc = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/danceability-discogs-effnet-1.pb", output="model/Softmax")
+            model_danc = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/danceability-discogs-effnet-1.pb", output="model/Softmax")
             predictions_danc = model_danc(embeddings_danc)
 
             for label, probability in zip(metadata_danc['classes'], predictions_danc.mean(axis=0)):
@@ -816,10 +816,10 @@ try:
 
             résultat_aggr = []
 
-            embedding_model_aggr = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_aggr = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_aggr = embedding_model_aggr(audio)
 
-            model_aggr = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_aggressive-discogs-effnet-1.pb", output="model/Softmax")
+            model_aggr = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_aggressive-discogs-effnet-1.pb", output="model/Softmax")
             predictions_aggr = model_aggr(embeddings_aggr)
 
             for label, probability in zip(metadata_aggr['classes'], predictions_aggr.mean(axis=0)):
@@ -854,10 +854,10 @@ try:
 
             résultat_happy = []
 
-            embedding_model_happy = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_happy = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_happy = embedding_model_happy(audio)
 
-            model_happy = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_happy-discogs-effnet-1.pb", output="model/Softmax")
+            model_happy = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_happy-discogs-effnet-1.pb", output="model/Softmax")
             predictions_happy = model_happy(embeddings_happy)
 
             for label, probability in zip(metadata_happy['classes'], predictions_happy.mean(axis=0)):
@@ -892,10 +892,10 @@ try:
 
             résultat_party = []
 
-            embedding_model_party = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_party = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_party = embedding_model_party(audio)
 
-            model_party = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_party-discogs-effnet-1.pb", output="model/Softmax")
+            model_party = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_party-discogs-effnet-1.pb", output="model/Softmax")
             predictions_party = model_party(embeddings_party)
 
             for label, probability in zip(metadata_party['classes'], predictions_party.mean(axis=0)):
@@ -930,10 +930,10 @@ try:
 
             résultat_relax = []
 
-            embedding_model_relax = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_relax = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_relax = embedding_model_relax(audio)
 
-            model_relax = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_relaxed-discogs-effnet-1.pb", output="model/Softmax")
+            model_relax = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_relaxed-discogs-effnet-1.pb", output="model/Softmax")
             predictions_relax = model_relax(embeddings_relax)
 
             for label, probability in zip(metadata_relax['classes'], predictions_relax.mean(axis=0)):
@@ -968,10 +968,10 @@ try:
 
             résultat_sad = []
 
-            embedding_model_sad = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_sad = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_sad = embedding_model_sad(audio)
 
-            model_sad = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_sad-discogs-effnet-1.pb", output="model/Softmax")
+            model_sad = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_sad-discogs-effnet-1.pb", output="model/Softmax")
             predictions_sad = model_sad(embeddings_sad)
 
             for label, probability in zip(metadata_sad['classes'], predictions_sad.mean(axis=0)):
@@ -1006,10 +1006,10 @@ try:
 
             résultat_acou = []
 
-            embedding_model_acou = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_acou = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_acou = embedding_model_acou(audio)
 
-            model_acou = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_acoustic-discogs-effnet-1.pb", output="model/Softmax")
+            model_acou = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_acoustic-discogs-effnet-1.pb", output="model/Softmax")
             predictions_acou = model_acou(embeddings_acou)
 
             for label, probability in zip(metadata_acou['classes'], predictions_acou.mean(axis=0)):
@@ -1044,10 +1044,10 @@ try:
 
             résultat_elec = []
 
-            embedding_model_elec = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_elec = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_elec = embedding_model_elec(audio)
 
-            model_elec = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/mood_electronic-discogs-effnet-1.pb", output="model/Softmax")
+            model_elec = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/mood_electronic-discogs-effnet-1.pb", output="model/Softmax")
             predictions_elec = model_elec(embeddings_elec)
 
             for label, probability in zip(metadata_elec['classes'], predictions_elec.mean(axis=0)):
@@ -1082,10 +1082,10 @@ try:
 
             résultat_vo_inst = []
 
-            embedding_model_vo_inst = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_vo_inst = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_vo_inst = embedding_model_vo_inst(audio)
 
-            model_vo_inst = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/voice_instrumental-discogs-effnet-1.pb", output="model/Softmax")
+            model_vo_inst = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/voice_instrumental-discogs-effnet-1.pb", output="model/Softmax")
             predictions_vo_inst = model_vo_inst(embeddings_vo_inst)
 
             for label, probability in zip(metadata_vo_inst['classes'], predictions_vo_inst.mean(axis=0)):
@@ -1119,10 +1119,10 @@ try:
 
             résultat_vo_gend = []
 
-            embedding_model_vo_gend = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_vo_gend = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_vo_gend = embedding_model_vo_gend(audio)
 
-            model_vo_gend = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/gender-discogs-effnet-1.pb", output="model/Softmax")
+            model_vo_gend = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/gender-discogs-effnet-1.pb", output="model/Softmax")
             predictions_vo_gend = model_vo_gend(embeddings_vo_gend)
 
             for label, probability in zip(metadata_vo_gend['classes'], predictions_vo_gend.mean(axis=0)):
@@ -1157,10 +1157,10 @@ try:
 
             résultat_timbre = []
 
-            embedding_model_timbre = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_timbre = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_timbre = embedding_model_timbre(audio)
 
-            model_timbre = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/timbre-discogs-effnet-1.pb", output="model/Softmax")
+            model_timbre = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/timbre-discogs-effnet-1.pb", output="model/Softmax")
             predictions_timbre = model_timbre(embeddings_timbre)
 
             for label, probability in zip(metadata_timbre['classes'], predictions_timbre.mean(axis=0)):
@@ -1196,10 +1196,10 @@ try:
 
             résultat_to_aton = []
 
-            embedding_model_to_aton = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
+            embedding_model_to_aton = TensorflowPredictEffnetDiscogs(graphFilename="E:/Programmes/Essentia/Models/discogs-effnet-bs64-1.pb", output="PartitionedCall:1")
             embeddings_to_aton = embedding_model_to_aton(audio)
 
-            model_to_aton = TensorflowPredict2D(graphFilename="E:/Programmes/Musique/Essentia/Essentia Python/Models/tonal_atonal-discogs-effnet-1.pb", output="model/Softmax")
+            model_to_aton = TensorflowPredict2D(graphFilename="E:/Programmes/Essentia/Models/tonal_atonal-discogs-effnet-1.pb", output="model/Softmax")
             predictions_to_aton = model_to_aton(embeddings_to_aton)
 
             for label, probability in zip(metadata_to_aton['classes'], predictions_to_aton.mean(axis=0)):
