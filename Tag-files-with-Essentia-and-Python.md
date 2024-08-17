@@ -1523,7 +1523,7 @@ except Exception:
 # Installation
 
 - Install [Python](https://www.python.org/)
-- Optionally, create a virtual environment in the folder of your choice (both venv commands). I haven't done this on Windows, so the package is installed globally, and so far it's working fine for me. But on my Linux distribution, [it's necessary](https://itsfoss.com/externally-managed-environment/),
+- Optionally, create a virtual environment in the folder of your choice (both venv commands). I haven't done this on Windows, so the package is installed globally, and so far it's working fine for me. But on my Linux distribution, [it's necessary](https://itsfoss.com/externally-managed-environment/)
 - In a terminal, do: `pip install path\to\essentia-2.1b6.dev0-cp312-cp312-win_amd64.whl` (replace with the exact path on your computer)
 
 
@@ -1561,7 +1561,7 @@ If you don't use `pyclean`, lines 1212, 1235, 1249 and 1267 need to be commented
 If you don't use `Unidecode`, lines 22 and 361 need to be commented out.
 
 To install these packages :
--  `python3 -m pip install mutagen` according to [documentation](https://mutagen.readthedocs.io). I guess you can just do `pip install mutagen`
+- `python3 -m pip install mutagen` according to [documentation](https://mutagen.readthedocs.io). I guess you can just do `pip install mutagen`
 - `pip install pyclean` (optional)
 - `pip install requests` (optional)
 - `pip install tqdm`
