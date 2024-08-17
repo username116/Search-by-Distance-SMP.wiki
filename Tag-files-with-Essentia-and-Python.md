@@ -157,7 +157,7 @@ Es Discogs 5-100 %    : Reggae - Dub; Reggae - Rocksteady; Funk-Soul - Afrobeat;
 The song Slow Roll can be listened to on [Bandcamp](https://tommy-guerrero-too-good.bandcamp.com/track/slow-roll).
 
 
-## Selected models
+# Selected models
 
 | Feature extractors                                                    | Models              |
 | --                                                                    | --                  |
@@ -198,7 +198,47 @@ About [FMA Small](https://github.com/mdeff/fma).
 
 ## Script used
 
-<details><summary>Script used</summary>
+I have two files, one called `Liste.py` and the other `Tags Essentia.py`, which can be placed wherever you want, but in the same folder.
+
+<details><summary>Liste.py</summary>
+
+```python
+# Caractères spéciaux :
+# [^\x00-\x7f]
+# [^\x00-\x7f!(’°ßçáéíóúàèùâêîôûäëïöüãñœ)]
+# Chemin avec 261 caractères trop long
+# r".{255,}",
+# r"",
+
+liste_de_fichiers = [
+
+
+# r"",
+
+
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\01. El camino negro.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\02. White sands.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\03. Highway hustle.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\04. Los padres.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\05. Headin west.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\06. Silent miles.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\07. Heat in the streets.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\08. Sidewalk soul.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\09. Slow roll.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\10. Postcard home.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\11. A distant closeness.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\12. Where water once was.flac",
+r"E:\Musique\Tommy Guerrero\2018 - Road to knowhere\13. The endless road.flac",
+
+
+
+    ]
+```
+
+</details>
+
+
+<details><summary>Tags Essentia.py</summary>
 
 ```python
 import os
@@ -1479,3 +1519,50 @@ except Exception:
 ```
 
 </details>
+
+# Installation
+
+- Install [Python](https://www.python.org/)
+- Optionally, create a virtual environment in the folder of your choice (both venv commands). I haven't done this on Windows, so the package is installed globally, and so far it's working fine for me. But on my Linux distribution, [it's necessary](https://itsfoss.com/externally-managed-environment/),
+- In a terminal, do: `pip install path\to\essentia-2.1b6.dev0-cp312-cp312-win_amd64.whl` (replace with the exact path on your computer)
+
+
+## Other Python packages
+
+- [mutagen](https://mutagen.readthedocs.io): to write tags to audio files
+- [pyclean](https://pypi.org/project/pyclean/) (optional): to clean up `__pycache__` folders. It's only cosmetic.
+- [requests](https://pypi.org/project/requests/) (optional): to send a notification to a cell phone when an error occurs
+- [tqdm](https://pypi.org/project/tqdm/): to display progress bars
+- [Unidecode](https://pypi.org/project/Unidecode/): to replace special or accented characters. I don't remember exactly why I did this, maybe it's not necessary.
+
+<details><summary>What Unidecode does</summary>
+
+Discogs400 labels:
+
+| before                            | after                             |
+| ---                               | ---                               |
+| Electronic---Musique Concrète     | Electronic---Musique Concrete     |
+| Folk, World, & Country---Laïkó    | Folk, World, & Country---Laiko    |
+| Folk, World, & Country---Raï      | Folk, World, & Country---Rai      |
+| Folk, World, & Country---Séga     | Folk, World, & Country---Sega     |
+| Folk, World, & Country---Éntekhno | Folk, World, & Country---Entekhno |
+| Latin---Baião                     | Latin---Baiao                     |
+| Latin---Forró                     | Latin---Forro                     |
+| Latin---Guaguancó                 | Latin---Guaguanco                 |
+| Latin---Norteño                   | Latin---Norteno                   |
+| Pop---Kayōkyoku                   | Pop---Kayokyoku                   |
+| Rock---Yé-Yé                      | Rock---Ye-Ye                      |
+
+</details>
+
+I hope I'm not forgetting anything.
+
+If you don't use `pyclean`, lines 1212, 1235, 1249 and 1267 need to be commented out.  
+If you don't use `Unidecode`, lines 22 and 361 need to be commented out.
+
+To install these packages :
+-  `python3 -m pip install mutagen` according to [documentation](https://mutagen.readthedocs.io). I guess you can just do `pip install mutagen`
+- `pip install pyclean` (optional)
+- `pip install requests` (optional)
+- `pip install tqdm`
+- `pip install Unidecode`
