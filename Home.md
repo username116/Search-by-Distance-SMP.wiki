@@ -2,7 +2,7 @@ Welcome to the Search-by-Distance-SMP wiki!
 
 <br />
 
-Objective: Tag audio files with [Essentia](https://essentia.upf.edu/) and Python, on Windows, and use these genre and mood tags with Search-by-Distance-SMP and [foobar2000](https://www.foobar2000.org/).
+Objective: Tag audio files with [Essentia](https://essentia.upf.edu/) and Python, on Windows, and use these genre and mood tags with Search-by-Distance-SMP and foobar2000.
 
 It's also possible on Linux, with a few modifications.
 
