@@ -43,15 +43,12 @@ AB mood             : Not acoustic; Not aggressive; Electronic; Not happy; Not p
 </p>
 </details>
 
-So for me, it's much more precise than before.  
-In fact, this precision was already available in the high-level data from AcousticBrainz.  
-But here we can choose the models, and the analysis can be done locally.
+So for me, it's much more precise than before. In fact, this precision was already available in the high-level data from AcousticBrainz. But here we can choose the models, and the analysis can be done locally.
 
 **Disadvantages:**
 
 - It will take some time at the beginning if you want to understand the script, modify it, make tests.
 - It will take time if you want to tag your entire library. It took me several weeks. It heats up the computer.
-- I can only tag flac and mp3 files.  
-  I have a few files of a different type. I converted them to flac, then manually copied the new tags in foobar to the original files. Then I deleted the flac copy.
+- I can only tag flac and mp3 files. I have a few files of a different type. I converted them to flac, then manually copied the new tags in foobar to the original files. Then I deleted the flac copy.
 - If there are different parts in the song, the scores will be an average over the song.
 
