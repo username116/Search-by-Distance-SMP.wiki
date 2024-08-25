@@ -49,6 +49,6 @@ So for me, it's much more precise than before. In fact, this precision was alrea
 
 - It will take some time at the beginning if you want to understand the script, modify it, make tests.
 - It will take time if you want to tag your entire library. It took me several weeks. It heats up the computer.
-- I can only tag flac and mp3 files. I have a few files of a different type. I converted them to flac, then manually copied the new tags in foobar to the original files. Then I deleted the flac copy.
+- I only know how to tag mp3 and flac files. I have a few files of a different type. I converted them to flac, analyzed these copies, then manually copied the new tags to the original files, using foobar. Then I deleted the flac copies.
 - If there are different parts in the song, the scores will be an average over the song.
 
