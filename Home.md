@@ -1,5 +1,4 @@
 <br />
-
 <br />
 
 Objective: Tag audio files with [Essentia](https://essentia.upf.edu/) and Python, on Windows, and use these genre and mood tags with Search-by-Distance-SMP and foobar2000.
@@ -9,21 +8,17 @@ It's also possible on Linux, with a few modifications.
 This is an alternative to some of the tags provided by [AcousticBrainz](https://acousticbrainz.org/).
 
 <br />
-
 <br />
 
 > [!NOTE]
 > I can only write tags to `flac` and `mp3` files. I don't know how to do it with other file types.
 
 <br />
-
 <br />
 
 **Does it work well with Search-by-Distance?**
 
-It's good for moods. For genres, it's a little less good, with variable results.  
-It also depends on the models, and the settings: maybe I give too much weight to moods in my Search-by-Distance settings.  
-All in all, I'm very happy with it. With the Graph and carefully hand-crafted tags, it could be perfect. 👌
+It's good for moods. For genres, it's a little less good, with variable results. It also depends on the models, and the settings. All in all, I'm very happy with it. With the Graph and carefully hand-crafted tags, it could be perfect. 👌
 
 Before, I only took these tags from AcousticBrainz:
 
