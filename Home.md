@@ -18,7 +18,7 @@ This is an alternative to some of the tags provided by [AcousticBrainz](https://
 
 **Does it work well with Search-by-Distance?**
 
-It's good for moods. For genres, it's a little less good, with variable results. It also depends on the models, and the settings. All in all, I'm very happy with it. With the Graph and carefully hand-crafted tags, it could be perfect. 👌
+It's good for moods. For genres, it's a little less good, with variable results. It also depends on the models, and the settings. Maybe my Search-by-Distance settings for moods are too high. All in all, I'm very happy with it. With the Graph and carefully hand-crafted tags, it could be perfect. 👌
 
 Before, I only took these tags from AcousticBrainz:
 
@@ -38,7 +38,7 @@ AB mood             : Not acoustic; Not aggressive; Electronic; Not happy; Not p
 </p>
 </details>
 
-So for me, it's much more precise than before. In fact, this precision was already available in the high-level data from AcousticBrainz. But here we can choose the models, and the analysis can be done locally.
+So for me, it's much more precise than before. In fact, this precision was already available in the high-level data from AcousticBrainz. But here the analysis can be done locally, and we can choose the models.
 
 **Disadvantages:**
 
