@@ -1,6 +1,6 @@
 <br />
 
-This is how I tagged audio files with [Essentia](https://essentia.upf.edu/) and Python, on Windows, and used these genre and mood tags with Search-by-Distance-SMP and foobar2000.  
+Here is how I tagged audio files with [Essentia](https://essentia.upf.edu/) and Python, on Windows, and used these genre and mood tags with Search-by-Distance-SMP and foobar2000.  
 It's also possible on Linux, with a few modifications.  
 This is an alternative to some of the tags provided by [AcousticBrainz](https://acousticbrainz.org/).
 
