@@ -33,7 +33,7 @@ AB mood             : Not acoustic; Not aggressive; Electronic; Not happy; Not p
 </p>
 </details>
 
-So for me, the new results are much more precise than before. In fact, this precision was already available in the high-level data from AcousticBrainz. But here the analysis can be done locally, and we can choose the models.
+So for me, the [new results](https://github.com/username116/Search-by-Distance-SMP/wiki/3.-Script-I-use#demo) are much more precise than before. In fact, this precision was already available in the high-level data from AcousticBrainz. But here the analysis can be done locally, and we can choose the models.
 
 **Disadvantages:**
 
