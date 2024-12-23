@@ -116,9 +116,9 @@ These scripts offer a solution to both problems, relying only in offline data (y
 
 - Tags must point to high-level data, so analysis (whether computational or human) must be done previously. 'Acoustic' or 'Happy' moods are high level data, 'barkbands' with a list of values is low-level data (meant to be used to calculate high-level ones). For more info: https://acousticbrainz.org/data
 - Tags not present are simply skipped. The script doesn't expect any specific tag to work, except the obvious ones (can not use GRAPH method without genre/style tags). This is done to not enforce an specific set of tags, only the ones you need / use.
-- Tags are not hard-linked to an specific tag-name convention. Genre may have as tag name 'genre', 'my_genre' or 'hjk'.
+- Tags are not hard-linked to an specific tag-name convention. Genre may have as tag name `genre`, `my_genre` or `hjk`.
 - Basic filtering features to solve some corner cases (for genre/styles).
-- Casing must be the same along all tags. i.e. 'Rock' always spelled as 'Rock'. Yes, it could be omitted using .toLowerCase(), but is a design decision, since it forces users to check the casing of their entire set of tags (ensuring a bit more consistency in other fields).
+- Casing must be the same along all tags. i.e. `Rock` always spelled as `Rock`. Yes, it could be omitted using .toLowerCase(), but is a design decision, since it forces users to check the casing of their entire set of tags (ensuring a bit more consistency in other fields).
 - Reproducibility all along the library set. And this is the main point of tag coherence. 
 	
 About Reproducibility: If two users tag a track with different genres or moods, then the results will be totally different. But that's not a problem as long as every user applies its own 'logic' to their entire library. i.e. if you have half of your library tagged right and the other half with missing tags, some wrongly set and others 'as is' when you got the files... then there is no coherence at all in your set of tracks nor your tags. Some follow a convention and others follow another convention. 
