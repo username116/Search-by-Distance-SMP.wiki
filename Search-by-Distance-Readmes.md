@@ -28,6 +28,8 @@
 
 > [!IMPORTANT]
 > This documentation may not be up to date.
+>
+> This is not the official repository (it's [here](https://github.com/regorxxx/Search-by-Distance-SMP)).
 
 # Search by distance
 
