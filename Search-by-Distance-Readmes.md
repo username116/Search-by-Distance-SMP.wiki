@@ -26,10 +26,15 @@
 [Tags global remap](#tags-global-remap)  
 [Toolbar](#toolbar)
 
+<br>
+
 > [!IMPORTANT]
 > This documentation may not be up to date.
 >
 > This is not the official repository (it's [here](https://github.com/regorxxx/Search-by-Distance-SMP)).
+
+<br>
+<br>
 
 # Search by distance
 
@@ -169,6 +174,8 @@ What happens if you don't want to (re)tag your files with moods, bpm, key, split
 
 What about a library properly tagged but using `rock` instead of `Rock` or `African Folk` instead of `Nubian Folk` (although that's a bit racist you know ;)? Then use substitutions at 'helpers/music_graph_descriptors_xxx.js' (not touching your files) and/or use mass tagging utilities to replace values (touching them). And what about having some tracks of my library properly tagged and not others? Then... garbage in, garbage out. Your mileage may vary.
 
+<br>
+<br>
 
 # Method: WEIGHT
 
@@ -179,6 +186,8 @@ WEIGHT presets work by matching genre\style tags (Rock $\neq$ Hard Rock), withou
 
 See [main readme](#search-by-distance) (ALL) for more usage info.
 
+<br>
+<br>
 
 # Method: DYNGENRE
 
@@ -188,6 +197,8 @@ DYNGENRE presets work by grouping similar genre\style tags (Rock group: Rock, Ha
 
 See [main readme](#search-by-distance) (ALL) for more usage info.
 
+<br>
+<br>
 
 # Method: GRAPH
 
@@ -201,6 +212,8 @@ Tags must be included on '.\helpers\music_graph_descriptors_xxx.js' to work.
 
 See [main readme](#search-by-distance) (ALL) for more usage info.
 
+<br>
+<br>
 
 # Filter: cultural
 
@@ -216,6 +229,8 @@ Filters: (pre-scoring filters)
 	
 - Genre cultural filter: by same/different continent or region than the selected track's genre/styles. Note a genre may be associated to multiple regions, contrary to artists.
 
+<br>
+<br>
 
 # Filter: dynamic query
 
@@ -314,6 +329,8 @@ It is not possible to add 2 tags which are going to be remapped at the same quer
 
 (*) Since `#TAG# IS VALUE` forces tag to be equal to value, muti-value tags follow the same rationale. If you want to use another logic (OR, combinations, etc.) between different values of the same tag then the tool to use would be 'Search Same By'.
 
+<br>
+<br>
 
 # Filter: influences
 
@@ -339,12 +356,17 @@ Filters: (pre-scoring filters)
   Note there is no distinction between influences (past) and derivatives (future), that's taken into account with the 'DATE' scoring and/or other query filters.
   For ex., to get influences from the past, use a dynamic query to only retrieve influences with a date lower than the current one. There are some filters specific for this by default on the settings.
 
+<br>
+<br>
 
 # Filter: similar artists
 
 Filters the library by a query built according to the similar artists of the reference track. This query is built on-the-fly using the file tags or JSON database (in both cases they must be computed first).
 
 Note it will always prefer file tags, if present, over any JSON database; both are never merged. This is done to ensure a possibility to override the database with a preferred value (tags) if desired. If that's not desired, just don't use similar artist tags or update them on demand.
+
+<br>
+<br>
 
 # Tags & Weights: cultural
 
@@ -376,6 +398,8 @@ Special Tags: (tags and weighting)
 	
   (*) May be negative if the related setting for values out of range is used.
 
+<br>
+<br>
 
 # Tags & Weights: related tracks
 
@@ -404,6 +428,8 @@ Special Tags: (tags and weighting)
 	
 - Setting unrelated tracks weight to -100 will ensure they will never be shown on the output playlist.
 
+<br>
+<br>
 
 # Tags & Weights: similar artists
 
@@ -425,6 +451,8 @@ Also note results are heavily dependent on tags, so if you totally change the ta
 
 Finally, it must be taken into consideration that 2 artists does not have to be considered mutually similar. i.e. A may be similar to B, but B may be more similar to C. Since only the most [up to] 10 similar artists are taken into consideration, in some use-cases situations like those are possible.
 
+<br>
+<br>
 
 # Scoring methods
 
@@ -442,11 +470,15 @@ Similarity scoring for genre and style weighting. There are multiple scoring met
 A chart comparing the available methods can be found at:  
 '.\helpers\readme\search_by_distance_scoring.png'
 
+<br>
+<br>
 
 # Scoring methods: chart
 
 ![Chart](https://github.com/username116/Search-by-Distance-SMP/blob/main/helpers/readme/search_by_distance_scoring.png "Chart")
 
+<br>
+<br>
 
 # Sorting: smart shuffle
 
@@ -486,6 +518,8 @@ There is an additional option to also try to avoid consecutive tracks with these
 
 These rules apply in addition to the main smart shuffle, swapping tracks position whenever possible without altering the main logic.
 
+<br>
+<br>
 
 # Sorting: harmonic mixing
 
@@ -497,6 +531,8 @@ The movements creates a 'path' along the track keys, so even changing or skippin
 Therefore, the track selection may change on every execution. Specially if there are not tracks on the pool to match all required movements. 
 Those unmatched movements will get skipped (lowering the playlist length per step), but next movements are relative to the currently selected track... so successive calls on a 'small' pool, will give totally different playlist lengths. We are not matching only keys, but a 'key path', which is stricter.
 
+<br>
+<br>
 
 # Recipes & Themes
 
@@ -519,6 +555,8 @@ Both type of files may be set to 'Hidden' (file attribute) to not show them on t
 
 Although all recipes are shown by default in a clean installation, it's recommended to hide those which will not be used on a daily basis to clean up the menu using the tip above.
 
+<br>
+<br>
 
 # User descriptors
 
@@ -534,6 +572,8 @@ Both the html and foobar scripts will use any setting on the user file (as if it
 [scripts folder] 'helpers/music_graph_descriptors_xxx.js'  
 [profile folder] 'js_data/helpers/music_graph_descriptors_xxx_user.js'.
 
+<br>
+<br>
 
 # Tagging requisites
 
@@ -597,6 +637,8 @@ Finally I have retrieved keys for my tracks using Traktor and the tag is written
 
   (4) It would be easier if from now on if I configure Traktor to write tag as "KEY".
 
+<br>
+<br>
 
 # Tags sources
 
@@ -635,6 +677,8 @@ NOTES AND WARNINGS:
 
     Playlist Tools script (see at top) has a tagger which may use it to tag files on batch too.
 
+<br>
+<br>
 
 # Other tags notes
 
@@ -655,6 +699,8 @@ TAGS TECHNICAL NOTES
 
 - DATE: as noted on [Tagging requisites](#tagging-requisites) readme, year format is preferred. In any case, at most places the DATE tag is rewrapped to use the TF to retrieve only the year part. Usage of a different format is at your own risk (although it should work).
 
+<br>
+<br>
 
 # Remove duplicates
 
@@ -679,6 +725,8 @@ Matching duplicates by %TITLE% may be somewhat tricky as soon as a library conta
 	
 Obviously these are no real 'duplicates', but the philosophy behind the 'remove duplicates' concept is not having 2 times the same song on a playlist, so having multiple versions of the same track is undesirable in many cases. This feature can be selectively enabled or disabled.
 
+<br>
+<br>
 
 # Scatter by tags
 
@@ -691,6 +739,8 @@ The intercalate option tries to avoid consecutive tags with same genre, style, a
 Whenever that's not possible, intercalation is still applied, having tracks with consecutive same tag at the end.  
 For ex (artist): A, B, C, A, B, C, A, B, A, A
 
+<br>
+<br>
 
 # Global settings
 
@@ -711,6 +761,8 @@ Also note in some cases these settings are the default values used the first tim
 
 For ex. the tooltip font is applied after reload/restart, since it is not configurable via panels, but the default tags set at 'globTags.json' are applied in most cases once at installation. Since scripts like Playlist-Tools-SMP or Search-By-Distance-SMP allow to configure tags and queries, those are only the values used by default. But once installed, they can only be changed via menus (or editing the properties panel).
 
+<br>
+<br>
 
 # Tags global remap
 
@@ -751,6 +803,8 @@ If we want to remap all date usage to our custom tag, just edit 'globTags.json' 
     [...]
 ```
 
+<br>
+<br>
 
 # Toolbar
 
