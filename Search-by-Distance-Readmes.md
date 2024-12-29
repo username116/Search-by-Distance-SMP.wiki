@@ -616,7 +616,7 @@ TAGS SOURCES
 
 (*) May require additional configuration or steps to either set a compatible tag name or merge values. See [Tagging requisites](#tagging-requisites) readme.
 
-(*) Outputs same values than Picard / AcousticBrainz. i.e. fully compatible (see warning below).
+(**) Outputs same values than Picard / AcousticBrainz. i.e. fully compatible (see warning below).
 
 NOTES AND WARNINGS:
 
@@ -626,12 +626,14 @@ NOTES AND WARNINGS:
 - Getting KEY tag from different sources:  
   Different software use different algorithms to compute KEY, therefore it is not recommended to mix tagging from different sources. Stick with one for the entire library; that way even if the KEY is wrong (not the real key), the errors will be the same across the entire library (essential for comparison purposes).
 
-- Mixx: https://mixxx.org  
-  Provides KEY tags, but will flatten all multivalue tags with spaces, making impossible to undone the tagging. Issue has been unresolved for years.
+  - Mixx: https://mixxx.org  
+    Provides KEY tags, but will flatten all multivalue tags with spaces, making impossible to undone the tagging. Issue has been unresolved for years.
 
-- Essentia: https://essentia.upf.edu/download.html  
-  See Precompiled extractor binaries (Linux, OSX, Win). Allow to extract KEY and BPM tags, but output to a txt file. Could be used with scripting for batch processing:  
-  `streaming_extractor_music.exe file.flac out.txt`
+  - Essentia: https://essentia.upf.edu/download.html  
+    See Precompiled extractor binaries (Linux, OSX, Win). Allow to extract KEY and BPM tags, but output to a txt file. Could be used with scripting for batch processing:  
+    `streaming_extractor_music.exe file.flac out.txt`
+
+    Playlist Tools script (see at top) has a tagger which may use it to tag files on batch too.
 
 
 # Other tags notes
